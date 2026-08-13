@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Misión La Gavia — Departamentos en preventa en Corregidora</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="description" content="Preventa de departamentos en Corregidora, Querétaro. Respiro urbano con diseño contemporáneo, roof garden, alberca y plaza comercial integrada. A 5 min de Constituyentes.">
+<meta property="og:title" content="Misión La Gavia — Respiro Urbano">
+<meta property="og:description" content="Departamentos en preventa en Corregidora, Querétaro. Un respiro urbano con precio preferencial de lanzamiento.">
+<meta property="og:image" content="/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--pino:#1c3029;--pino-2:#26433a;--musgo:#5a7a63;--arena:#e7ddcb;--arena-cl:#f3ede0;--terracota:#c26a44;--tinta:#141a17;--linea:#b8a98d;--blanco:#fbf9f4;--r:2px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Archivo',system-ui,sans-serif;background:var(--arena-cl);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em}
+  .eyebrow{font-family:'Archivo';font-weight:600;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--musgo)}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;background:transparent;transition:background .4s,padding .4s}
+  nav.scrolled{background:rgba(20,26,23,.92);padding:12px 28px;backdrop-filter:blur(6px)}
+  .brand{display:inline-flex;align-items:center;text-decoration:none;line-height:0}
+  .brand-logo{height:52px;width:auto;display:block;transition:height .4s}
+  nav.scrolled .brand-logo{height:42px}
+  .brand span{color:var(--terracota)}
+  .nav-cta{font-family:'Archivo';font-weight:600;font-size:.8rem;letter-spacing:.04em;color:var(--pino);background:var(--arena);padding:10px 18px;border-radius:var(--r);text-decoration:none;transition:transform .2s,background .2s}
+  .nav-cta:hover{transform:translateY(-1px);background:var(--blanco)}
+
+  .hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:var(--blanco);overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,23,.35) 0%,rgba(20,26,23,.1) 45%,rgba(20,26,23,.88) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:0 0 88px;animation:rise 1s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+  .hero .eyebrow{color:var(--arena);margin-bottom:20px;display:block}
+  .hero h1{font-size:clamp(2.6rem,6.5vw,5rem);max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+  .hero h1 em{font-style:italic;color:var(--arena)}
+  .hero p.lede{margin-top:22px;max-width:48ch;font-size:1.12rem;color:#eee7da;font-weight:400;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+  .hero-actions{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-block;font-family:'Archivo';font-weight:600;font-size:.92rem;letter-spacing:.03em;text-decoration:none;padding:16px 28px;border-radius:var(--r);transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none}
+  .btn-primary{background:var(--terracota);color:var(--blanco)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(194,106,68,.4)}
+  .btn-ghost{background:rgba(251,249,244,.12);color:var(--blanco);border:1px solid rgba(231,221,203,.5);backdrop-filter:blur(4px)}
+  .btn-ghost:hover{background:rgba(231,221,203,.2)}
+
+  .strip{background:var(--tinta);color:var(--arena-cl);padding:20px 0}
+  .strip .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;justify-content:center;text-align:center}
+  .strip b{font-family:'Fraunces';font-weight:500;font-size:1.05rem}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--terracota);display:inline-block}
+
+  section{padding:96px 0}
+  .section-head{max-width:46ch;margin-bottom:52px}
+  .section-head h2{font-size:clamp(2rem,4.4vw,3.1rem);margin-top:14px}
+  .section-head p{margin-top:16px;color:#4a544b;font-size:1.05rem}
+
+  .concepto{background:var(--arena-cl)}
+  .concepto .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .concepto blockquote{font-family:'Fraunces';font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;color:var(--pino);font-weight:400}
+  .concepto blockquote em{font-style:italic;color:var(--terracota)}
+  .concepto .card{background:var(--pino);color:var(--arena-cl);padding:40px;border-radius:var(--r)}
+  .concepto .card .eyebrow{color:var(--arena)}
+  .concepto .card p{margin-top:14px;color:#d6ddd4}
+  .concepto .card .who{margin-top:26px;padding-top:22px;border-top:1px solid rgba(231,221,203,.2);font-size:.9rem;color:var(--arena)}
+
+  /* FACHADAS split */
+  .fachadas{background:var(--blanco);padding:0}
+  .fachadas .split{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+  .fachadas .ph{position:relative;overflow:hidden}
+  .fachadas .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+  .fachadas .ph:hover img{transform:scale(1.04)}
+  .fachadas .txt{display:flex;flex-direction:column;justify-content:center;padding:72px 60px;background:var(--pino);color:var(--arena-cl)}
+  .fachadas .txt .eyebrow{color:var(--arena)}
+  .fachadas .txt h2{font-size:clamp(2rem,4vw,2.9rem);margin-top:14px;max-width:16ch}
+  .fachadas .txt h2 em{font-style:italic;color:var(--arena)}
+  .fachadas .txt p{margin-top:18px;color:#cdd6cc;max-width:42ch}
+
+  .galeria{background:var(--arena-cl)}
+  .gal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;grid-auto-rows:220px}
+  .gal-item{position:relative;overflow:hidden;border-radius:var(--r);background:var(--arena)}
+  .gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .gal-item:hover img{transform:scale(1.05)}
+  .gal-item .cap{position:absolute;left:0;bottom:0;right:0;padding:22px 20px 16px;background:linear-gradient(transparent,rgba(20,26,23,.8));color:var(--blanco);font-family:'Fraunces';font-size:1.15rem;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+  .gal-item:hover .cap{opacity:1;transform:none}
+  .g-a{grid-column:span 4;grid-row:span 2}.g-b{grid-column:span 2}.g-c{grid-column:span 2}.g-d{grid-column:span 2}.g-e{grid-column:span 2}.g-f{grid-column:span 2}
+
+  /* AMENIDADES con fotos */
+  .amen{background:var(--blanco)}
+  .amen-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .amen-card{position:relative;border-radius:var(--r);overflow:hidden;min-height:300px;display:flex;align-items:flex-end}
+  .amen-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+  .amen-card:hover img{transform:scale(1.05)}
+  .amen-card::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(20,26,23,.82))}
+  .amen-card .lbl{position:relative;z-index:2;padding:28px 26px;color:var(--blanco)}
+  .amen-card .lbl h3{font-size:1.5rem}
+  .amen-card .lbl p{margin-top:6px;font-size:.92rem;color:#e2ddd0;max-width:34ch}
+  .amen-tall{grid-row:span 1}
+
+  .attrs{background:var(--arena-cl)}
+  .grid-attr{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linea);border:1px solid var(--linea)}
+  .attr{background:var(--arena-cl);padding:38px 30px;transition:background .3s}
+  .attr:hover{background:var(--blanco)}
+  .attr .num{font-family:'Fraunces';font-size:.85rem;color:var(--terracota);letter-spacing:.05em}
+  .attr h3{font-size:1.32rem;margin:14px 0 8px;color:var(--pino)}
+  .attr p{font-size:.94rem;color:#54604f}
+
+  .roof{position:relative;color:var(--blanco);min-height:520px;display:flex;align-items:center;overflow:hidden}
+  .roof-bg{position:absolute;inset:0;z-index:0}
+  .roof-bg img{width:100%;height:100%;object-fit:cover}
+  .roof-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,23,.82) 0%,rgba(20,26,23,.5) 50%,rgba(20,26,23,.2) 100%)}
+  .roof .wrap{position:relative;z-index:2}
+  .roof .eyebrow{color:var(--arena)}
+  .roof h2{font-size:clamp(2rem,4.4vw,3rem);margin-top:14px;max-width:16ch}
+  .roof h2 em{font-style:italic;color:var(--arena)}
+  .roof p{margin-top:18px;max-width:40ch;color:#e7e2d6}
+
+  .dual{background:var(--pino);color:var(--arena-cl)}
+  .dual .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .dual .col{padding:64px 48px;border:1px solid rgba(231,221,203,.18)}
+  .dual .col:first-child{border-right:none}
+  .dual .eyebrow{color:var(--arena)}
+  .dual h3{font-size:2rem;margin:16px 0 14px}
+  .dual p{color:#cdd6cc;max-width:34ch}
+  .dual .tag{display:inline-block;margin-top:22px;font-family:'Archivo';font-weight:600;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--terracota)}
+
+  /* UBICACIÓN con aérea */
+  .ubi{background:var(--arena-cl)}
+  .ubi .top{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;margin-bottom:44px}
+  .ubi-list{list-style:none;margin-top:26px}
+  .ubi-list li{padding:16px 0;border-bottom:1px solid var(--linea);display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+  .ubi-list li:last-child{border-bottom:none}
+  .ubi-list .zona{font-family:'Fraunces';font-size:1.2rem;color:var(--pino)}
+  .ubi-list .meta{font-size:.86rem;color:var(--musgo);text-align:right}
+  .map-card{background:var(--pino);border-radius:var(--r);padding:44px;color:var(--arena-cl);display:flex;flex-direction:column;justify-content:space-between;min-height:340px;background-image:radial-gradient(circle at 1px 1px,rgba(231,221,203,.14) 1px,transparent 0);background-size:26px 26px}
+  .map-card h3{font-size:1.7rem;line-height:1.15}
+  .map-card a{margin-top:24px;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font-family:'Archivo';font-weight:600;font-size:.88rem;text-decoration:none;color:var(--pino);background:var(--arena);padding:13px 22px;border-radius:var(--r);transition:transform .2s}
+  .map-card a:hover{transform:translateY(-2px)}
+  .aerea{position:relative;border-radius:var(--r);overflow:hidden}
+  .aerea img{width:100%;display:block}
+  .aerea .cap{position:absolute;left:0;bottom:0;right:0;padding:26px 24px 18px;background:linear-gradient(transparent,rgba(20,26,23,.85));color:var(--blanco);font-family:'Fraunces';font-size:1.25rem}
+
+  .lead{background:var(--tinta);color:var(--blanco)}
+  .lead .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .lead h2{font-size:clamp(2rem,4vw,2.9rem);max-width:14ch}
+  .lead h2 em{font-style:italic;color:var(--terracota)}
+  .lead .lede{margin-top:18px;color:#c7cdc5;max-width:38ch}
+  .lead .promise{margin-top:22px;font-size:.9rem;color:var(--musgo);display:flex;align-items:center;gap:8px}
+  form{background:var(--blanco);color:var(--tinta);padding:40px;border-radius:var(--r)}
+  .field{margin-bottom:20px}
+  .field label{display:block;font-size:.78rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--musgo);margin-bottom:7px}
+  .field input{width:100%;padding:14px 16px;font-family:'Archivo';font-size:1rem;border:1px solid var(--linea);border-radius:var(--r);background:var(--arena-cl);transition:border .2s,background .2s}
+  .field input:focus{outline:none;border-color:var(--pino);background:var(--blanco)}
+  form .btn-primary{width:100%;margin-top:6px;font-size:1rem}
+  .form-note{margin-top:16px;font-size:.78rem;color:#7a8478;text-align:center}
+  .thanks{display:none;text-align:center;padding:30px 10px}
+  .thanks.show{display:block}
+  .thanks h3{color:var(--pino);font-size:1.6rem;margin-bottom:10px}
+
+  footer{background:var(--pino);color:var(--arena);padding:56px 0 34px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end}
+  footer .brand{color:var(--blanco);font-size:1.4rem}
+  footer .fine{font-size:.8rem;color:var(--musgo);max-width:40ch;line-height:1.6}
+  .wa-float{position:fixed;bottom:22px;right:22px;z-index:60;background:#25d366;color:#fff;font-family:'Archivo';font-weight:600;font-size:.9rem;padding:14px 20px;border-radius:40px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.22);display:flex;align-items:center;gap:9px;transition:transform .2s}
+  .wa-float:hover{transform:scale(1.04)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:860px){
+    .concepto .wrap,.ubi .top,.lead .wrap{grid-template-columns:1fr;gap:38px}
+    .grid-attr{grid-template-columns:1fr}
+    .dual .wrap{grid-template-columns:1fr}
+    .dual .col:first-child{border-right:1px solid rgba(231,221,203,.18)}
+    .fachadas .split{grid-template-columns:1fr}
+    .fachadas .txt{padding:52px 32px}
+    .amen-grid{grid-template-columns:1fr}
+    section{padding:68px 0}
+    .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+    .g-a{grid-column:span 2;grid-row:span 2}.g-b,.g-c,.g-d,.g-e,.g-f{grid-column:span 1}
+    .roof .wrap{padding-top:40px;padding-bottom:40px}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="brand" aria-label="Misión La Gavia — inicio"><img src="logo-blanco.png" alt="Misión La Gavia" class="brand-logo"></a>
+  <a href="#contacto" class="nav-cta">Solicitar preventa</a>
+</nav>
+
+<!-- HERO: acceso con marca -->
+<header class="hero">
+  <div class="hero-bg"><img src="hero.jpg" alt="Acceso a Misión La Gavia al atardecer con señalización de marca" fetchpriority="high"></div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Preventa activa · Corregidora, Querétaro</span>
+    <h1>Un <em>respiro urbano</em> en la zona que ya conoces.</h1>
+    <p class="lede">Departamentos en preventa con diseño contemporáneo, roof garden, alberca y plaza comercial integrada — a cinco minutos de Constituyentes. Las mejores ubicaciones se eligen primero.</p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn btn-primary">Solicitar información de preventa</a>
+      <a href="#amenidades" class="btn btn-ghost">Ver el proyecto</a>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <b>Precio preferencial de lanzamiento</b><span class="dot"></span>
+    <b>3 tipos de departamento</b><span class="dot"></span>
+    <b>Alberca, roof garden y pet park</b><span class="dot"></span>
+    <b>Desarrollado por BBR Habitarea</b>
+  </div>
+</div>
+
+<!-- CONCEPTO -->
+<section class="concepto" id="concepto">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">El concepto</span>
+      <blockquote>Corregidora creció contigo. La Gavia es la oportunidad de <em>quedarte cerca</em> de lo que conoces, con la casa que sigue.</blockquote>
+    </div>
+    <div class="card reveal">
+      <span class="eyebrow">Respiro urbano</span>
+      <p>Diseño contemporáneo desarrollado por Vega González + Vázquez Mellado. Espacios que respiran dentro de la ciudad: amplitud, luz y áreas comunes pensadas para la familia.</p>
+      <p class="who">Para quienes crecieron entre Tejeda, Pueblo Nuevo, El Pueblito y Jardines de la Hacienda — y saben lo que vale esta tierra.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FACHADAS -->
+<section class="fachadas">
+  <div class="split reveal">
+    <div class="txt">
+      <span class="eyebrow">La arquitectura</span>
+      <h2>Diseño contemporáneo que <em>envejece bien.</em></h2>
+      <p>Volúmenes limpios, terrazas ajardinadas y una paleta cálida que se integra al entorno de Corregidora. Un conjunto pensado para verse tan bien en diez años como el día de la entrega.</p>
+    </div>
+    <div class="ph"><img src="fachada-1.jpg" alt="Fachada de Misión La Gavia al atardecer" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- AMENIDADES con fotos -->
+<section class="amen" id="amenidades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Las amenidades</span>
+      <h2>Todo el conjunto es tu extensión de casa.</h2>
+      <p>Áreas comunes diseñadas para la familia, con paisajismo, sombra y lugares para reunirse o desconectar. Imágenes de carácter ilustrativo.</p>
+    </div>
+    <div class="amen-grid reveal">
+      <div class="amen-card"><img src="am-alberca.jpg" alt="Alberca con área de asoleadero y pérgola" loading="lazy"><div class="lbl"><h3>Alberca y asoleadero</h3><p>Pérgola, camastros y jardín para los días de sol.</p></div></div>
+      <div class="amen-card"><img src="am-jardin.jpg" alt="Jardín central con pérgola y áreas verdes" loading="lazy"><div class="lbl"><h3>Jardín y estar</h3><p>Áreas verdes con lavanda y espacios de convivencia.</p></div></div>
+      <div class="amen-card"><img src="am-petpark.jpg" alt="Pet park con juegos para mascotas" loading="lazy"><div class="lbl"><h3>Pet park</h3><p>Un espacio pensado también para tu mascota.</p></div></div>
+      <div class="amen-card"><img src="am-terraza.jpg" alt="Terraza social bajo pérgola de madera" loading="lazy"><div class="lbl"><h3>Terraza social</h3><p>Bajo pérgola, para reunir a la familia y amigos.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA interiores -->
+<section class="galeria" id="galeria">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Los interiores</span>
+      <h2>Así se vive por dentro.</h2>
+      <p>Diseño contemporáneo con acabados de lujo, cocinas integrales y recámaras con vestidor.</p>
+    </div>
+    <div class="gal-grid reveal">
+      <div class="gal-item g-a"><img src="sala.jpg" alt="Sala y comedor de concepto abierto" loading="lazy"><span class="cap">Sala y comedor de concepto abierto</span></div>
+      <div class="gal-item g-b"><img src="cocina.jpg" alt="Cocina integral con isla" loading="lazy"><span class="cap">Cocina integral con isla</span></div>
+      <div class="gal-item g-c"><img src="comedor.jpg" alt="Comedor amplio con luz natural" loading="lazy"><span class="cap">Comedor con luz natural</span></div>
+      <div class="gal-item g-d"><img src="recamara-2.jpg" alt="Recámara principal con vestidor" loading="lazy"><span class="cap">Recámara principal con vestidor</span></div>
+      <div class="gal-item g-e"><img src="recamara-1.jpg" alt="Recámara secundaria con clóset" loading="lazy"><span class="cap">Recámara con clóset integrado</span></div>
+      <div class="gal-item g-f"><img src="terraza-2.jpg" alt="Terraza privada con cocina exterior" loading="lazy"><span class="cap">Terraza privada del departamento</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ATRIBUTOS -->
+<section class="attrs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Lo que incluye</span>
+      <h2>Pensado para vivir bien y crecer patrimonio.</h2>
+    </div>
+    <div class="grid-attr reveal">
+      <div class="attr"><div class="num">01</div><h3>Seguridad 24/7</h3><p>Acceso controlado y vigilancia permanente para la tranquilidad de tu familia.</p></div>
+      <div class="attr"><div class="num">02</div><h3>Roof garden y jardín</h3><p>Departamentos con jardín propio o roof garden privado, según el tipo elegido.</p></div>
+      <div class="attr"><div class="num">03</div><h3>Plaza comercial integrada</h3><p>Servicios y comercio dentro del mismo proyecto, sin salir de casa.</p></div>
+      <div class="attr"><div class="num">04</div><h3>Amenidades premium</h3><p>Alberca, terraza social, pet park y áreas verdes con paisajismo.</p></div>
+      <div class="attr"><div class="num">05</div><h3>Zona de plusvalía</h3><p>Corregidora es de las zonas con mayor crecimiento y proyección de valor en Querétaro.</p></div>
+      <div class="attr"><div class="num">06</div><h3>A 5 min de Constituyentes</h3><p>Conexión inmediata con las vías y plazas principales de la ciudad.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOF FEATURE -->
+<section class="roof">
+  <div class="roof-bg"><img src="roof-lounge.jpg" alt="Roof garden con lounge y vista a la ciudad" loading="lazy"></div>
+  <div class="wrap">
+    <span class="eyebrow">El roof garden</span>
+    <h2>Tu <em>respiro</em> empieza donde termina la ciudad.</h2>
+    <p>Roof garden con lounge, comedor exterior y vista abierta a Corregidora. El lugar donde la familia se reúne y el día se desacelera.</p>
+  </div>
+</section>
+
+<!-- DUAL -->
+<section class="dual">
+  <div class="wrap reveal">
+    <div class="col">
+      <span class="eyebrow">Para vivir</span>
+      <h3>Tu siguiente etapa, sin salir de tu zona.</h3>
+      <p>Espacios amplios, tres tipos de departamento, seguridad y amenidades pensadas para la familia — o para quienes buscan un espacio más a su medida.</p>
+      <span class="tag">Evoluciona tu estilo de vida</span>
+    </div>
+    <div class="col">
+      <span class="eyebrow">Para invertir</span>
+      <h3>Entrar primero es entrar mejor.</h3>
+      <p>Precio preferencial de lanzamiento en preventa y una ubicación con plusvalía comprobada. El momento de la decisión define el rendimiento.</p>
+      <span class="tag">Patrimonio desde el inicio</span>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN con aérea -->
+<section class="ubi">
+  <div class="wrap">
+    <div class="top">
+      <div class="reveal">
+        <span class="eyebrow">La ubicación</span>
+        <h2 style="font-size:clamp(2rem,4.4vw,3.1rem);margin-top:14px;color:var(--pino)">Rodeado de lo que ya es tuyo.</h2>
+        <ul class="ubi-list">
+          <li><span class="zona">Constituyentes</span><span class="meta">5 min · vía principal</span></li>
+          <li><span class="zona">Tejeda</span><span class="meta">Comercio y servicios</span></li>
+          <li><span class="zona">El Pueblito</span><span class="meta">Centro histórico</span></li>
+          <li><span class="zona">Jardines de la Hacienda</span><span class="meta">Zona consolidada</span></li>
+        </ul>
+      </div>
+      <div class="map-card reveal">
+        <h3>Las mejores ubicaciones se eligen primero.</h3>
+        <a href="https://maps.app.goo.gl/QSHQYMs6kZYfqwVaA" target="_blank" rel="noopener">Ver en el mapa →</a>
+      </div>
+    </div>
+    <div class="aerea reveal">
+      <img src="aerea.jpg" alt="Vista aérea del conjunto Misión La Gavia integrado en Corregidora" loading="lazy">
+      <span class="cap">El conjunto integrado a la zona consolidada de Corregidora.</span>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD FORM -->
+<section class="lead" id="contacto">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--arena)">Da el siguiente paso hoy</span>
+      <h2>No es solo un departamento. Es una <em>decisión que se nota.</em></h2>
+      <p class="lede">Déjanos tus datos y un asesor te comparte disponibilidad, tipos de departamento y el precio preferencial de preventa.</p>
+      <p class="promise"><span class="dot"></span> Un asesor te contacta en menos de 60 minutos.</p>
+    </div>
+    <div class="reveal">
+      <form name="preventa-la-gavia" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="leadForm">
+        <input type="hidden" name="form-name" value="preventa-la-gavia">
+        <input type="hidden" name="desarrollo" value="Misión La Gavia">
+        <p style="display:none"><label>No llenar: <input name="bot-field"></label></p>
+        <div class="field"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" required autocomplete="name"></div>
+        <div class="field"><label for="correo">Correo</label><input type="email" id="correo" name="correo" required autocomplete="email"></div>
+        <div class="field"><label for="telefono">Teléfono</label><input type="tel" id="telefono" name="telefono" required autocomplete="tel"></div>
+        <button type="submit" class="btn btn-primary">Recibir información ahora</button>
+        <p class="form-note">Al enviar aceptas ser contactado por un asesor de Misión La Gavia.</p>
+      </form>
+      <div class="thanks" id="thanks">
+        <h3>¡Gracias! Recibimos tus datos.</h3>
+        <p>Un asesor te contactará muy pronto con la información de preventa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="logo-blanco.png" alt="Misión La Gavia" style="height:88px;width:auto;margin-bottom:16px">
+      <p class="fine">Preventa de departamentos en Corregidora, Querétaro. Desarrollado por BBR Habitarea. Diseño por Vega González + Vázquez Mellado.</p>
+    </div>
+    <p class="fine">Copyright © Misión La Gavia 2026. Todos los derechos reservados. Imágenes y características de carácter ilustrativo; sujetas a cambios sin previo aviso.</p>
+  </div>
+</footer>
+
+<a href="https://wa.link/ugejlt" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.5-1.2-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.5-.3.3c-.1.1-.3.3-.1.5.1.3.7 1.1 1.4 1.8.9.8 1.7 1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.4z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const form=document.getElementById('leadForm');
+  form.addEventListener('submit',async(ev)=>{
+    ev.preventDefault();
+    const data=new URLSearchParams(new FormData(form)).toString();
+    try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data});
+      form.style.display='none';document.getElementById('thanks').classList.add('show');
+    }catch(err){form.submit()}
+  });
+</script>
+</body>
+</html>
